@@ -1,5 +1,6 @@
 package com.greenmods.canonnukes.shell.nuke;
 
+import com.greenmods.canonnukes.Config;
 import com.greenmods.canonnukes.shell.ModShells;
 import com.greenmods.canonnukes.world.explosion.NukeExplosion;
 import net.minecraft.core.Direction;
@@ -10,6 +11,7 @@ import net.minecraft.world.level.Explosion;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import org.jetbrains.annotations.NotNull;
 import rbasamoyai.createbigcannons.index.CBCMunitionPropertiesHandlers;
 import rbasamoyai.createbigcannons.munitions.big_cannon.FuzedBigCannonProjectile;
 import rbasamoyai.createbigcannons.munitions.big_cannon.config.BigCannonCommonShellProperties;
@@ -29,7 +31,7 @@ public class NukeShellProjectile extends FuzedBigCannonProjectile {
     @Override
     protected void detonate(Position position) {
         if (this.level() instanceof ServerLevel serverLevel) {
-            float radius = 35F;
+            float radius = Config.BLAST_RADIUS.get().floatValue();
 
             NukeExplosion explosion = new NukeExplosion(
                     serverLevel,

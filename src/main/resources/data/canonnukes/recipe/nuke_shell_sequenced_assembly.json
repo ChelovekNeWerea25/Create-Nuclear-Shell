@@ -1,0 +1,100 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:sturdy_sheet"
+  },
+  "transitional_item": {
+    "id": "canonnukes:incomplete_nuke_shell"
+  },
+  "loops": 4,
+  "results": [
+    {
+      "id": "canonnukes:nuke_shell",
+      "chance": 85.0
+    },
+    {
+      "id": "create:precision_mechanism",
+      "chance": 10.0
+    },
+    {
+      "id": "create:crushed_raw_iron",
+      "chance": 5.0
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "canonnukes:incomplete_nuke_shell"
+        },
+        {
+          "item": "minecraft:tnt"
+        }
+      ],
+      "results": [
+        {
+          "id": "canonnukes:incomplete_nuke_shell"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "canonnukes:incomplete_nuke_shell"
+        }
+      ],
+      "results": [
+        {
+          "id": "canonnukes:incomplete_nuke_shell"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "canonnukes:incomplete_nuke_shell"
+        },
+        {
+          "item": "create:precision_mechanism"
+        }
+      ],
+      "results": [
+        {
+          "id": "canonnukes:incomplete_nuke_shell"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "canonnukes:incomplete_nuke_shell"
+        },
+        {
+          "item": "create:brass_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "canonnukes:incomplete_nuke_shell"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "canonnukes:incomplete_nuke_shell"
+        }
+      ],
+      "results": [
+        {
+          "id": "canonnukes:incomplete_nuke_shell"
+        }
+      ]
+    }
+  ]
+}
